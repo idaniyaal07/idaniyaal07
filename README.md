@@ -40,11 +40,9 @@ Multi-tenant web app for construction accounts-payable teams: upload rental invo
 
 ---
 
-## Open Source / Personal Projects
-*(source available — see pinned repos)*
+## Personal Project
 
 - **Scope Creep Detector** — Built and shipped in a 24-hour challenge. Paste client conversations, get extracted scope, flagged scope creep with severity ratings, and a drafted pushback message, powered by a 5-step sequential AI agent chain with a self-evaluator loop.
-- **Image Convertor** — Local desktop batch image converter (thousands of files, any format to any format) built on Electron + Sharp/libvips, with pause/resume, retry, and crash-safe resume.
 
 ---
 
