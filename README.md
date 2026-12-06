@@ -6,6 +6,7 @@ AI-native software engineer (Lahore, Pakistan) building production React/Next.js
 - 🤖 Daily AI-assisted engineering: agent chains, self-evaluation loops, rapid prototyping
 - 🌱 Learning: Python / Django, backend architecture
 - 📫 Reach me: idaniyaal07@gmail.com · [LinkedIn](https://www.linkedin.com/in/daniyal-safdar-813b97423/)
+- 🌐 Portfolio: [portfolio2-8n5x.vercel.app](https://portfolio2-8n5x.vercel.app)
 
 ---
 
